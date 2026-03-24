@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #B9FFB7;
+    align-items: center;
+}
+.container{
+    min-height: 500px;
+    width: 500px;
+    background-color:#e4dfdf;
+    margin: auto;
+    border: 3px solid burlywood;
+    border-radius: 10px;
+}
+.store-name{
+    background-color: bisque;
+    padding: 10px;
+    text-align: center;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom: 3px solid burlywood;
+}
+
+.store-name span{
+    padding: 15px;
+    margin-top: 10px;
+}
+.store-name span input{
+    width: 100px;
+}
+
+.labels{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr  0.5fr;
+    font-weight: bold;
+    padding: 10px;
+    border-bottom: 2px solid #ccc;
+    background-color: #f3f3f3;
+}
+.boxes{
+    color: black;
+}
+.item-box{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr  0.5fr;
+    font-weight: 500;
+    padding: 10px;
+    border-bottom: 2px solid #ccc;
+}
+
+
+.bill-labels{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    font-weight: bold;
+    padding: 10px;
+    border-bottom: 2px solid #ccc;
+    background-color: #f3f3f3;
+}
+.bill-boxes{
+    color: black;
+}
+.bill-box{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr  1fr;
+    font-weight: 500;
+    padding: 10px;
+    border-bottom: 2px solid #ccc;
+}
+
+input{
+    width: 80px;
+}
+.subtotal{
+    text-align: center;
+}
+.del-btn{
+    cursor: pointer;
+}
+
+.btn-container{
+    text-align: center;
+    margin: 10px;
+}
+#view-btn{
+    padding: 10px 16px;
+    font-weight: 500;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    background-color: #bcc3f0;
+    cursor: pointer;
+}
+
+#back-btn{
+    display: block;
+    margin: 10px 10px;
+    padding: 10px;
+    font-weight: 500;
+    font-size: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #bcc3f0;
+    cursor: pointer;
+}
+
+.subtotal{
+    text-align: end;
+    padding: 10px;
+    margin-right: 40px;
+    font-weight: bold;
+}
